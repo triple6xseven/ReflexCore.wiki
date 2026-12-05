@@ -1,9 +1,9 @@
-<!-- reflexcore-public-wiki-v1:81cf72f7437ab0c15a97d367ad04c64be7d72a31c02c5090db8ac8dcd4a7761e -->
+<!-- reflexcore-public-wiki-v1:e56cffc067975a0bd6d553d55fc8a076abd85e44f1d4098971edbad38e73275f -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [7877700ed6dc6c087acdc0d1d30becdf0048aa01](https://github.com/triple6xseven/ReflexCore/tree/7877700ed6dc6c087acdc0d1d30becdf0048aa01).
+Technical source snapshot: [5b1d7686cfc74b8136866060ad5649db838b06a4](https://github.com/triple6xseven/ReflexCore/tree/5b1d7686cfc74b8136866060ad5649db838b06a4).
 
 | Capability | Catalogue status |
 |---|---|
@@ -11,11 +11,11 @@ Technical source snapshot: [7877700ed6dc6c087acdc0d1d30becdf0048aa01](https://gi
 | `desktop.handoff` Verify a folder | Preview 3 |
 | `desktop.rename` Supervised extension rename | Preview 3 |
 | `desktop.composition` Verified text composition | Main, fixture |
-| `desktop.queue` Approve, cancel and inspect | Preview 3 |
+| `desktop.queue` Approve, cancel and inspect | Preview 3, Main |
 | `desktop.navigation` Command palette and navigation history | Main |
 | `desktop.appearance` Themes and typography | Main |
 | `desktop.companion` Companion 3D and Classic widget | Preview 3 |
-| `desktop.stop` Scoped stop and emergency stop | Main |
+| `desktop.stop` Scoped stop and emergency stop | Main, fixture |
 | `desktop.diagnostics` Fixture evidence and measurement | Main, fixture |
 | `runtime.observation` Window inventory and UIA inspection | Main |
 | `runtime.world-state` Structured evidence and planning | Main, fixture |
@@ -38,6 +38,6 @@ Technical source snapshot: [7877700ed6dc6c087acdc0d1d30becdf0048aa01](https://gi
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/7877700ed6dc6c087acdc0d1d30becdf0048aa01/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/5b1d7686cfc74b8136866060ad5649db838b06a4/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

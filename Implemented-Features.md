@@ -1,9 +1,9 @@
-<!-- reflexcore-public-wiki-v1:eb97129bb0db0333008ceef46306c07b75f6599e4f8aa89c4fc203f648bba118 -->
+<!-- reflexcore-public-wiki-v1:072f5740e7032c8933d221f9f71691a0d3c1a28b54ad00d161e4c0276803cdb3 -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [58d03af329b3fd482b5bcd98c7460a45b29eaafd](https://github.com/triple6xseven/ReflexCore/tree/58d03af329b3fd482b5bcd98c7460a45b29eaafd).
+Technical source snapshot: [ba036982a1531092f183322260f0147904f6159b](https://github.com/triple6xseven/ReflexCore/tree/ba036982a1531092f183322260f0147904f6159b).
 
 | Capability | Catalogue status |
 |---|---|
@@ -26,8 +26,10 @@ Technical source snapshot: [58d03af329b3fd482b5bcd98c7460a45b29eaafd](https://gi
 | `runtime.model-console` Local provider management | Preview 3, Main |
 | `runtime.neural-evaluation` Managed execution and evaluation readback | Main, experimental |
 | `vision.window-preview` Source-bound window capture | Main, experimental |
+| `vision.world-refresh` Read-only desktop refresh | Main, fixture |
 | `vision.offline-scoring` Annotated frame replay and scoring | Main, experimental |
 | `game.cs16-teammate` Owned loopback lobby and learning status | Preview 3, experimental |
+| `game.cs16-owner-server` Administrator-managed CS 1.6 bot | experimental |
 | `game.cs16-inspect` Practice and learning evidence | Main, experimental |
 | `game.shared-control` Consented foreground practice controls | Main, experimental |
 | `game.citadel` Citadel Lab and OpenAI connection | Main, experimental |
@@ -38,6 +40,6 @@ Technical source snapshot: [58d03af329b3fd482b5bcd98c7460a45b29eaafd](https://gi
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

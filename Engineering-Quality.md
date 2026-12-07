@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:9c98baab6e1b6164fbaa2bd4f1d075f4b86becfe0fd32aaa5167a7ed2be8db40 -->
+<!-- reflexcore-public-wiki-v1:627c4f76e167c80175b87841825dca5df6016182bc3a7c2b523cc048e4b6f655 -->
 # Engineering Quality
 
 Qualified fixes link source revisions, independent test effects and unresolved limits. The audit register distinguishes read coverage, reproduction and verified repair.
 
-Technical source snapshot: [58d03af329b3fd482b5bcd98c7460a45b29eaafd](https://github.com/triple6xseven/ReflexCore/tree/58d03af329b3fd482b5bcd98c7460a45b29eaafd).
+Technical source snapshot: [ba036982a1531092f183322260f0147904f6159b](https://github.com/triple6xseven/ReflexCore/tree/ba036982a1531092f183322260f0147904f6159b).
 
 ## Canonical sources
 
-- [docs/audit/TECHNICAL-AUDIT.md](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/docs/audit/TECHNICAL-AUDIT.md)
-- [docs/audit/ARCHITECTURE-FOLLOWUP.md](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/docs/audit/ARCHITECTURE-FOLLOWUP.md)
-- [docs/audit/FINDINGS.json](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/docs/audit/FINDINGS.json)
+- [docs/audit/TECHNICAL-AUDIT.md](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/docs/audit/TECHNICAL-AUDIT.md)
+- [docs/audit/ARCHITECTURE-FOLLOWUP.md](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/docs/audit/ARCHITECTURE-FOLLOWUP.md)
+- [docs/audit/FINDINGS.json](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/docs/audit/FINDINGS.json)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

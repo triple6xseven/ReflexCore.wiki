@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:9fa8d79c27a3b46747f21338689f84899726337e001bd60fac4962f2bb86739e -->
+<!-- reflexcore-public-wiki-v1:6e06368da821529888f41bade8df856e548c808920029635a6a32c2b7197b8dd -->
 # Game Intelligence
 
 The CS 1.6 teammate and practice tooling target an owned loopback lab. Route decisions, candidate learning and independently verified game events retain different meanings.
 
-Technical source snapshot: [58d03af329b3fd482b5bcd98c7460a45b29eaafd](https://github.com/triple6xseven/ReflexCore/tree/58d03af329b3fd482b5bcd98c7460a45b29eaafd).
+Technical source snapshot: [ba036982a1531092f183322260f0147904f6159b](https://github.com/triple6xseven/ReflexCore/tree/ba036982a1531092f183322260f0147904f6159b).
 
 ## Canonical sources
 
-- [docs/CS16-LOCAL-TEAM.md](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/docs/CS16-LOCAL-TEAM.md)
-- [docs/CS16-PLAYABLE-TEAMMATE.md](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/docs/CS16-PLAYABLE-TEAMMATE.md)
-- [docs/CS16-BENCHMARK.md](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/docs/CS16-BENCHMARK.md)
+- [docs/CS16-LOCAL-TEAM.md](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/docs/CS16-LOCAL-TEAM.md)
+- [docs/CS16-PLAYABLE-TEAMMATE.md](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/docs/CS16-PLAYABLE-TEAMMATE.md)
+- [docs/CS16-BENCHMARK.md](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/docs/CS16-BENCHMARK.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

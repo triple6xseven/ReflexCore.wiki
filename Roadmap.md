@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:bc6c51b11e3a3a8e97998c3d1e1cf7788048c59d8355026e3ef38514cfeece1c -->
+<!-- reflexcore-public-wiki-v1:7cf3b163c022c68dd98c6a959a1ba6c91c35364a328a630395f75a4251444f25 -->
 # Roadmap
 
 The roadmap records current priorities, qualification gates and deferred research. Consult source and release provenance before relying on a proposed feature.
 
-Technical source snapshot: [58d03af329b3fd482b5bcd98c7460a45b29eaafd](https://github.com/triple6xseven/ReflexCore/tree/58d03af329b3fd482b5bcd98c7460a45b29eaafd).
+Technical source snapshot: [ba036982a1531092f183322260f0147904f6159b](https://github.com/triple6xseven/ReflexCore/tree/ba036982a1531092f183322260f0147904f6159b).
 
 ## Canonical sources
 
-- [docs/ROADMAP.md](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/docs/ROADMAP.md)
-- [CHANGELOG.md](https://github.com/triple6xseven/ReflexCore/blob/58d03af329b3fd482b5bcd98c7460a45b29eaafd/CHANGELOG.md)
+- [docs/ROADMAP.md](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/docs/ROADMAP.md)
+- [CHANGELOG.md](https://github.com/triple6xseven/ReflexCore/blob/ba036982a1531092f183322260f0147904f6159b/CHANGELOG.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

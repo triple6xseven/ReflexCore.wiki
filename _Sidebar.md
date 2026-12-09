@@ -1,4 +1,4 @@
-<!-- reflexcore-public-wiki-v1:54c438b46caf18ddba8d672796d1d947a8933cd7822de22adc5d8b878e640905 -->
+<!-- reflexcore-public-wiki-v1:5349e077008ffe3da6b80709fdbf0dac463d352f7f5aca97181abf0d1b09c7e4 -->
 # ReflexCore Wiki
 
 ## Start here
@@ -9,6 +9,7 @@
 - [Capability Status and Availability](https://github.com/triple6xseven/ReflexCore/wiki/Capability-Status)
 - [Studio and Customization](https://github.com/triple6xseven/ReflexCore/wiki/Studio-and-Customization)
 - [Troubleshooting](https://github.com/triple6xseven/ReflexCore/wiki/Troubleshooting)
+- [Frequently Asked Questions](https://github.com/triple6xseven/ReflexCore/wiki/FAQ)
 
 ## Runtime architecture
 
@@ -29,12 +30,14 @@
 - [Security and Privacy](https://github.com/triple6xseven/ReflexCore/wiki/Security-and-Privacy)
 - [Roadmap](https://github.com/triple6xseven/ReflexCore/wiki/Roadmap)
 - [Contributing](https://github.com/triple6xseven/ReflexCore/wiki/Contributing)
+- [Research and Collaboration](https://github.com/triple6xseven/ReflexCore/wiki/Research-Overview)
 
 ## Optional experiences
 
 - [ReflexVision](https://github.com/triple6xseven/ReflexCore/wiki/ReflexVision)
 - [Game Intelligence](https://github.com/triple6xseven/ReflexCore/wiki/Game-Intelligence)
 - [ReflexCompanion](https://github.com/triple6xseven/ReflexCore/wiki/ReflexCompanion)
+- [Local Models](https://github.com/triple6xseven/ReflexCore/wiki/Local-Models)
 
 
-Technical source snapshot: [ba036982a1531092f183322260f0147904f6159b](https://github.com/triple6xseven/ReflexCore/tree/ba036982a1531092f183322260f0147904f6159b).
+Technical source snapshot: [47ca01ff797d6988580af94d55074d9b7d3c1eb3](https://github.com/triple6xseven/ReflexCore/tree/47ca01ff797d6988580af94d55074d9b7d3c1eb3).

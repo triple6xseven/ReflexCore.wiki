@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:75ef10f4fc7597d9e79ab1a5508853be6aa6a82607ead9d25cb70b399c62e935 -->
+<!-- reflexcore-public-wiki-v1:3b6614d0c83e70f545bc4d47d35daf70fa4bb966fcc5b4b7ea897094ba4faef8 -->
 # Local Models
 
 Find dependencies and setup for the optional local model provider and inspect the checks for model admission and resource use.
 
-Technical source snapshot: [183e17b8c397d744bc6fa12755ae6130b5fdba36](https://github.com/triple6xseven/ReflexCore/tree/183e17b8c397d744bc6fa12755ae6130b5fdba36).
+Technical source snapshot: [ff826cf8c17604cc17122ec8117a2c9af6ebb9de](https://github.com/triple6xseven/ReflexCore/tree/ff826cf8c17604cc17122ec8117a2c9af6ebb9de).
 
 ## Canonical sources
 
-- [docs/MODEL-CONSOLE-062.md](https://github.com/triple6xseven/ReflexCore/blob/183e17b8c397d744bc6fa12755ae6130b5fdba36/docs/MODEL-CONSOLE-062.md)
-- [docs/WINDOWS-DOWNLOADS.md#choose-the-dependencies-you-need](https://github.com/triple6xseven/ReflexCore/blob/183e17b8c397d744bc6fa12755ae6130b5fdba36/docs/WINDOWS-DOWNLOADS.md#choose-the-dependencies-you-need)
+- [docs/MODEL-CONSOLE-062.md](https://github.com/triple6xseven/ReflexCore/blob/ff826cf8c17604cc17122ec8117a2c9af6ebb9de/docs/MODEL-CONSOLE-062.md)
+- [docs/WINDOWS-DOWNLOADS.md#choose-the-dependencies-you-need](https://github.com/triple6xseven/ReflexCore/blob/ff826cf8c17604cc17122ec8117a2c9af6ebb9de/docs/WINDOWS-DOWNLOADS.md#choose-the-dependencies-you-need)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

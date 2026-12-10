@@ -1,9 +1,9 @@
-<!-- reflexcore-public-wiki-v1:6ca9ea441945f7576a95ade2ed25e96556e05b53797f4d7210af8239ca335941 -->
+<!-- reflexcore-public-wiki-v1:2e933104753c2046d21218b7a0f80a1e19a59ca6c8fc7f86a892596649773b03 -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [183e17b8c397d744bc6fa12755ae6130b5fdba36](https://github.com/triple6xseven/ReflexCore/tree/183e17b8c397d744bc6fa12755ae6130b5fdba36).
+Technical source snapshot: [ff826cf8c17604cc17122ec8117a2c9af6ebb9de](https://github.com/triple6xseven/ReflexCore/tree/ff826cf8c17604cc17122ec8117a2c9af6ebb9de).
 
 | Capability | Catalogue status |
 |---|---|
@@ -11,6 +11,7 @@ Technical source snapshot: [183e17b8c397d744bc6fa12755ae6130b5fdba36](https://gi
 | `desktop.handoff` Verify a folder | Preview 4, Preview 3 |
 | `desktop.handoff-model` Optional checklist suggestions | Main, experimental |
 | `desktop.file-intelligence` Indexed filesystem metadata | experimental |
+| `desktop.file-live-index` Opt-in filesystem monitoring | experimental |
 | `desktop.rename` Supervised extension rename | Preview 4, Preview 3 |
 | `desktop.composition` Verified text composition | Main, fixture |
 | `desktop.queue` Approve, cancel and inspect | Preview 4, Main |
@@ -50,6 +51,6 @@ Technical source snapshot: [183e17b8c397d744bc6fa12755ae6130b5fdba36](https://gi
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/183e17b8c397d744bc6fa12755ae6130b5fdba36/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/ff826cf8c17604cc17122ec8117a2c9af6ebb9de/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

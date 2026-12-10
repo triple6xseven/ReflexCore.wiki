@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:b368154264897c7c5e262e65f9c33e329d86527fada84f005e3dafd384ab17ab -->
+<!-- reflexcore-public-wiki-v1:1aaf23c0b33d7f1e865c7f04f7ea9db96162570719dbf11349b1988c5068c01b -->
 # ReflexCompanion
 
 The desktop Companion and Classic widget offer separate overlay modes and controls. The model and renderer requirements are recorded in the source guide.
 
-Technical source snapshot: [030879fa39f7d6d535ae3f284072a75c05f844bd](https://github.com/triple6xseven/ReflexCore/tree/030879fa39f7d6d535ae3f284072a75c05f844bd).
+Technical source snapshot: [ca5e29b8b62e0787be7e712023718d962a96bcc9](https://github.com/triple6xseven/ReflexCore/tree/ca5e29b8b62e0787be7e712023718d962a96bcc9).
 
 ## Canonical sources
 
-- [docs/REFLEXCOMPANION.md](https://github.com/triple6xseven/ReflexCore/blob/030879fa39f7d6d535ae3f284072a75c05f844bd/docs/REFLEXCOMPANION.md)
-- [docs/COMPANION-ASSET-LICENSE.md](https://github.com/triple6xseven/ReflexCore/blob/030879fa39f7d6d535ae3f284072a75c05f844bd/docs/COMPANION-ASSET-LICENSE.md)
+- [docs/REFLEXCOMPANION.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/REFLEXCOMPANION.md)
+- [docs/COMPANION-ASSET-LICENSE.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/COMPANION-ASSET-LICENSE.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

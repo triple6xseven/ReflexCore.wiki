@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:a9d4641a640e6939fea4e319d69fa04d65737de811077a73cc01df6b11cd41ec -->
+<!-- reflexcore-public-wiki-v1:07d861bc4dae705e2f45d4d68e5576720357ee8a9eef742039cebb73030cc681 -->
 # Frequently Asked Questions
 
 Check platform and model requirements, what is in the public preview and where to find verification evidence.
 
-Technical source snapshot: [030879fa39f7d6d535ae3f284072a75c05f844bd](https://github.com/triple6xseven/ReflexCore/tree/030879fa39f7d6d535ae3f284072a75c05f844bd).
+Technical source snapshot: [ca5e29b8b62e0787be7e712023718d962a96bcc9](https://github.com/triple6xseven/ReflexCore/tree/ca5e29b8b62e0787be7e712023718d962a96bcc9).
 
 ## Canonical sources
 
-- [docs/FAQ.md](https://github.com/triple6xseven/ReflexCore/blob/030879fa39f7d6d535ae3f284072a75c05f844bd/docs/FAQ.md)
-- [docs/WINDOWS-DOWNLOADS.md](https://github.com/triple6xseven/ReflexCore/blob/030879fa39f7d6d535ae3f284072a75c05f844bd/docs/WINDOWS-DOWNLOADS.md)
+- [docs/FAQ.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/FAQ.md)
+- [docs/WINDOWS-DOWNLOADS.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/WINDOWS-DOWNLOADS.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

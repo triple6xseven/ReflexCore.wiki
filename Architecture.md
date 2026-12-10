@@ -1,9 +1,9 @@
-<!-- reflexcore-public-wiki-v1:ae8c37f05afea3324da90c2c95c7589596d012fc0d8330a97a9134201921c8c5 -->
+<!-- reflexcore-public-wiki-v1:ac46feed33a74a3422bca3f04984a33044e4b126a37d958d54fd29572a8a2571 -->
 # Architecture
 
 Studio and MCP submit to the runtime through scoped approval paths. Native execution owns identity, effects and terminal evidence. The developer Bridge maintains provenance and checkpoints through a separate path.
 
-Technical source snapshot: [030879fa39f7d6d535ae3f284072a75c05f844bd](https://github.com/triple6xseven/ReflexCore/tree/030879fa39f7d6d535ae3f284072a75c05f844bd).
+Technical source snapshot: [ca5e29b8b62e0787be7e712023718d962a96bcc9](https://github.com/triple6xseven/ReflexCore/tree/ca5e29b8b62e0787be7e712023718d962a96bcc9).
 
 ```mermaid
 flowchart LR
@@ -18,8 +18,8 @@ flowchart LR
 
 ## Canonical sources
 
-- [docs/INTEGRATION.md#component-map](https://github.com/triple6xseven/ReflexCore/blob/030879fa39f7d6d535ae3f284072a75c05f844bd/docs/INTEGRATION.md#component-map)
-- [docs/architecture/REFLEXCORE-1.0.md](https://github.com/triple6xseven/ReflexCore/blob/030879fa39f7d6d535ae3f284072a75c05f844bd/docs/architecture/REFLEXCORE-1.0.md)
-- [docs/TECHNICAL-OVERVIEW.md](https://github.com/triple6xseven/ReflexCore/blob/030879fa39f7d6d535ae3f284072a75c05f844bd/docs/TECHNICAL-OVERVIEW.md)
+- [docs/INTEGRATION.md#component-map](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/INTEGRATION.md#component-map)
+- [docs/architecture/REFLEXCORE-1.0.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/architecture/REFLEXCORE-1.0.md)
+- [docs/TECHNICAL-OVERVIEW.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/TECHNICAL-OVERVIEW.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

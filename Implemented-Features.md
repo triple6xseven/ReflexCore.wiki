@@ -1,18 +1,20 @@
-<!-- reflexcore-public-wiki-v1:6dfc90b75360306d4390b884fff825f97a10a38c2b4c51e8391da3004f016a5b -->
+<!-- reflexcore-public-wiki-v1:6ca9ea441945f7576a95ade2ed25e96556e05b53797f4d7210af8239ca335941 -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [47ca01ff797d6988580af94d55074d9b7d3c1eb3](https://github.com/triple6xseven/ReflexCore/tree/47ca01ff797d6988580af94d55074d9b7d3c1eb3).
+Technical source snapshot: [183e17b8c397d744bc6fa12755ae6130b5fdba36](https://github.com/triple6xseven/ReflexCore/tree/183e17b8c397d744bc6fa12755ae6130b5fdba36).
 
 | Capability | Catalogue status |
 |---|---|
 | `desktop.demo` Agent demo | Preview 4, Preview 3 |
 | `desktop.handoff` Verify a folder | Preview 4, Preview 3 |
 | `desktop.handoff-model` Optional checklist suggestions | Main, experimental |
+| `desktop.file-intelligence` Indexed filesystem metadata | experimental |
 | `desktop.rename` Supervised extension rename | Preview 4, Preview 3 |
 | `desktop.composition` Verified text composition | Main, fixture |
 | `desktop.queue` Approve, cancel and inspect | Preview 4, Main |
+| `desktop.folder-inspection` Read-only model-selected folder checks | Main, experimental |
 | `desktop.navigation` Command palette and navigation history | Main |
 | `desktop.appearance` Themes and typography | Preview 4, Main |
 | `desktop.companion` Companion 3D and Classic widget | Preview 4, Preview 3 |
@@ -48,6 +50,6 @@ Technical source snapshot: [47ca01ff797d6988580af94d55074d9b7d3c1eb3](https://gi
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/47ca01ff797d6988580af94d55074d9b7d3c1eb3/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/183e17b8c397d744bc6fa12755ae6130b5fdba36/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

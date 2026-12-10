@@ -1,4 +1,4 @@
-<!-- reflexcore-public-wiki-v1:5349e077008ffe3da6b80709fdbf0dac463d352f7f5aca97181abf0d1b09c7e4 -->
+<!-- reflexcore-public-wiki-v1:2b6cb67028ab260834077abbc25888df6c531548dfe429d870b504bcd6f43ea7 -->
 # ReflexCore Wiki
 
 ## Start here
@@ -8,6 +8,7 @@
 - [Implemented Features](https://github.com/triple6xseven/ReflexCore/wiki/Implemented-Features)
 - [Capability Status and Availability](https://github.com/triple6xseven/ReflexCore/wiki/Capability-Status)
 - [Studio and Customization](https://github.com/triple6xseven/ReflexCore/wiki/Studio-and-Customization)
+- [File Intelligence](https://github.com/triple6xseven/ReflexCore/wiki/File-Intelligence)
 - [Troubleshooting](https://github.com/triple6xseven/ReflexCore/wiki/Troubleshooting)
 - [Frequently Asked Questions](https://github.com/triple6xseven/ReflexCore/wiki/FAQ)
 
@@ -40,4 +41,4 @@
 - [Local Models](https://github.com/triple6xseven/ReflexCore/wiki/Local-Models)
 
 
-Technical source snapshot: [47ca01ff797d6988580af94d55074d9b7d3c1eb3](https://github.com/triple6xseven/ReflexCore/tree/47ca01ff797d6988580af94d55074d9b7d3c1eb3).
+Technical source snapshot: [183e17b8c397d744bc6fa12755ae6130b5fdba36](https://github.com/triple6xseven/ReflexCore/tree/183e17b8c397d744bc6fa12755ae6130b5fdba36).

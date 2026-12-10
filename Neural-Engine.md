@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:d6459ab1a58116956d749e00202fd68bc9eaa38d6f3737eb9e590b324bca9c56 -->
+<!-- reflexcore-public-wiki-v1:522699610d5fa082d8eaeca19de3689554e6c7232facbd33de8c05aaf16cebc8 -->
 # Neural Engine
 
 Managed local execution keeps reservations and interruption evidence. The evaluator binds receipts to a frozen study. Additional provider and model research follows independent acceptance.
 
-Technical source snapshot: [47ca01ff797d6988580af94d55074d9b7d3c1eb3](https://github.com/triple6xseven/ReflexCore/tree/47ca01ff797d6988580af94d55074d9b7d3c1eb3).
+Technical source snapshot: [183e17b8c397d744bc6fa12755ae6130b5fdba36](https://github.com/triple6xseven/ReflexCore/tree/183e17b8c397d744bc6fa12755ae6130b5fdba36).
 
 ## Canonical sources
 
-- [docs/NEURAL-MANAGED-EXECUTION.md](https://github.com/triple6xseven/ReflexCore/blob/47ca01ff797d6988580af94d55074d9b7d3c1eb3/docs/NEURAL-MANAGED-EXECUTION.md)
-- [docs/NEURAL-EVALUATION.md](https://github.com/triple6xseven/ReflexCore/blob/47ca01ff797d6988580af94d55074d9b7d3c1eb3/docs/NEURAL-EVALUATION.md)
+- [docs/NEURAL-MANAGED-EXECUTION.md](https://github.com/triple6xseven/ReflexCore/blob/183e17b8c397d744bc6fa12755ae6130b5fdba36/docs/NEURAL-MANAGED-EXECUTION.md)
+- [docs/NEURAL-EVALUATION.md](https://github.com/triple6xseven/ReflexCore/blob/183e17b8c397d744bc6fa12755ae6130b5fdba36/docs/NEURAL-EVALUATION.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

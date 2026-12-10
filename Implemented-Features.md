@@ -1,9 +1,9 @@
-<!-- reflexcore-public-wiki-v1:2e933104753c2046d21218b7a0f80a1e19a59ca6c8fc7f86a892596649773b03 -->
+<!-- reflexcore-public-wiki-v1:83f87cc6c73b08a17d1e0bf8e763ca249d53f4556bf122d71c27264185233a7b -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [ff826cf8c17604cc17122ec8117a2c9af6ebb9de](https://github.com/triple6xseven/ReflexCore/tree/ff826cf8c17604cc17122ec8117a2c9af6ebb9de).
+Technical source snapshot: [ef4c073d5797551050490f84eddefc817b9b045a](https://github.com/triple6xseven/ReflexCore/tree/ef4c073d5797551050490f84eddefc817b9b045a).
 
 | Capability | Catalogue status |
 |---|---|
@@ -51,6 +51,6 @@ Technical source snapshot: [ff826cf8c17604cc17122ec8117a2c9af6ebb9de](https://gi
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/ff826cf8c17604cc17122ec8117a2c9af6ebb9de/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/ef4c073d5797551050490f84eddefc817b9b045a/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

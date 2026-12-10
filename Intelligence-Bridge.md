@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:6b1248a5e258f9bb792bce70b87e1d0650f5c34a7b728ff66fe61c838e028df5 -->
+<!-- reflexcore-public-wiki-v1:32abb4768544436c4ff8fae08ab1e344812cbc4a9d6d260aab6fb63f6721bde4 -->
 # Intelligence Bridge
 
 The optional experimental Bridge exposes scoped development evidence and recovery. The loaded client, plugin and native observer must be checked independently.
 
-Technical source snapshot: [ff826cf8c17604cc17122ec8117a2c9af6ebb9de](https://github.com/triple6xseven/ReflexCore/tree/ff826cf8c17604cc17122ec8117a2c9af6ebb9de).
+Technical source snapshot: [ef4c073d5797551050490f84eddefc817b9b045a](https://github.com/triple6xseven/ReflexCore/tree/ef4c073d5797551050490f84eddefc817b9b045a).
 
 ## Canonical sources
 
-- [docs/CODEX-INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/ff826cf8c17604cc17122ec8117a2c9af6ebb9de/docs/CODEX-INTEGRATION.md)
-- [docs/MCP.md](https://github.com/triple6xseven/ReflexCore/blob/ff826cf8c17604cc17122ec8117a2c9af6ebb9de/docs/MCP.md)
-- [docs/DEVBRIDGE.md](https://github.com/triple6xseven/ReflexCore/blob/ff826cf8c17604cc17122ec8117a2c9af6ebb9de/docs/DEVBRIDGE.md)
+- [docs/CODEX-INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/ef4c073d5797551050490f84eddefc817b9b045a/docs/CODEX-INTEGRATION.md)
+- [docs/MCP.md](https://github.com/triple6xseven/ReflexCore/blob/ef4c073d5797551050490f84eddefc817b9b045a/docs/MCP.md)
+- [docs/DEVBRIDGE.md](https://github.com/triple6xseven/ReflexCore/blob/ef4c073d5797551050490f84eddefc817b9b045a/docs/DEVBRIDGE.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

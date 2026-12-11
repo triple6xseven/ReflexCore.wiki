@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:e340bb1a6dbcf9e7c23e25a1457c8b886dbb0edb7293bf5f42b67ede91608dcf -->
+<!-- reflexcore-public-wiki-v1:554de59b497873cad006009dcea62c3838fd32b05b3ae7ef1c1474ac1a3ee011 -->
 # File Intelligence
 
-Use the development Studio workspace to search a local metadata snapshot and inspect storage. Check availability against the Windows release notes.
+Windows Preview 5 includes local metadata search, storage review, scan progress and per-scope automatic updates. Select an owned folder to start.
 
-Technical source snapshot: [43bf8cc54213d72e087d8fbfe5078b4223d7747b](https://github.com/triple6xseven/ReflexCore/tree/43bf8cc54213d72e087d8fbfe5078b4223d7747b).
+Technical source snapshot: [f46864b438e32b78105495ac41b340acf42560b3](https://github.com/triple6xseven/ReflexCore/tree/f46864b438e32b78105495ac41b340acf42560b3).
 
 ## Canonical sources
 
-- [docs/FILE-INTELLIGENCE.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/docs/FILE-INTELLIGENCE.md)
-- [docs/FILE-INTELLIGENCE-REFERENCES.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/docs/FILE-INTELLIGENCE-REFERENCES.md)
+- [docs/FILE-INTELLIGENCE.md](https://github.com/triple6xseven/ReflexCore/blob/f46864b438e32b78105495ac41b340acf42560b3/docs/FILE-INTELLIGENCE.md)
+- [docs/FILE-INTELLIGENCE-REFERENCES.md](https://github.com/triple6xseven/ReflexCore/blob/f46864b438e32b78105495ac41b340acf42560b3/docs/FILE-INTELLIGENCE-REFERENCES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

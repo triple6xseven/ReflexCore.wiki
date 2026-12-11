@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:c9afd003f78394fcfb669a76369163fc083275840d0767511da6cced232a7b30 -->
+<!-- reflexcore-public-wiki-v1:d2cc21618b07f3d50972e4f5227af90019bb352a599b8a3e16b5b0aaf5a2be50 -->
 # Security and Privacy
 
 Approval, foreground identity and owned process boundaries constrain effects. Public documentation omits private task prompts, operator settings and raw local telemetry.
 
-Technical source snapshot: [43bf8cc54213d72e087d8fbfe5078b4223d7747b](https://github.com/triple6xseven/ReflexCore/tree/43bf8cc54213d72e087d8fbfe5078b4223d7747b).
+Technical source snapshot: [f46864b438e32b78105495ac41b340acf42560b3](https://github.com/triple6xseven/ReflexCore/tree/f46864b438e32b78105495ac41b340acf42560b3).
 
 ## Canonical sources
 
-- [SECURITY.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/SECURITY.md)
-- [docs/REPOSITORY-SECURITY.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/docs/REPOSITORY-SECURITY.md)
-- [docs/EMERGENCY-STOP.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/docs/EMERGENCY-STOP.md)
+- [SECURITY.md](https://github.com/triple6xseven/ReflexCore/blob/f46864b438e32b78105495ac41b340acf42560b3/SECURITY.md)
+- [docs/REPOSITORY-SECURITY.md](https://github.com/triple6xseven/ReflexCore/blob/f46864b438e32b78105495ac41b340acf42560b3/docs/REPOSITORY-SECURITY.md)
+- [docs/EMERGENCY-STOP.md](https://github.com/triple6xseven/ReflexCore/blob/f46864b438e32b78105495ac41b340acf42560b3/docs/EMERGENCY-STOP.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

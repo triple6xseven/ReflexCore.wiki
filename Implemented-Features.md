@@ -1,17 +1,17 @@
-<!-- reflexcore-public-wiki-v1:8f62fad1a02d23f5f97f1fb07fba6d0f9a6dec87f3365db5b26d1e1f2d6f1d46 -->
+<!-- reflexcore-public-wiki-v1:26bdeab8783e94487d6fbbe0be03acded3f088d962d58325ef83e14c4c5bfa4f -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [43bf8cc54213d72e087d8fbfe5078b4223d7747b](https://github.com/triple6xseven/ReflexCore/tree/43bf8cc54213d72e087d8fbfe5078b4223d7747b).
+Technical source snapshot: [f46864b438e32b78105495ac41b340acf42560b3](https://github.com/triple6xseven/ReflexCore/tree/f46864b438e32b78105495ac41b340acf42560b3).
 
 | Capability | Catalogue status |
 |---|---|
 | `desktop.demo` Agent demo | Preview 4, Preview 3 |
 | `desktop.handoff` Verify a folder | Preview 4, Preview 3 |
 | `desktop.handoff-model` Optional checklist suggestions | Main, experimental |
-| `desktop.file-intelligence` Indexed filesystem metadata | experimental |
-| `desktop.file-live-index` Opt-in filesystem monitoring | experimental |
+| `desktop.file-intelligence` Indexed filesystem metadata | Preview 5, fixture |
+| `desktop.file-live-index` Opt-in filesystem monitoring | Preview 5, fixture |
 | `desktop.rename` Supervised extension rename | Preview 4, Preview 3 |
 | `desktop.composition` Verified text composition | Main, fixture |
 | `desktop.queue` Approve, cancel and inspect | Preview 4, Main |
@@ -47,10 +47,10 @@ Technical source snapshot: [43bf8cc54213d72e087d8fbfe5078b4223d7747b](https://gi
 | `bridge.recovery` Scoped development context | Bridge 0.4.2, experimental |
 | `bridge.knowledge` Revision-bound engineering evidence | Main |
 | `bridge.usage` Explicit usage inspection | Main, experimental |
-| `distribution.windows` Setup and portable packages | Preview 4 |
+| `distribution.windows` Setup and portable packages | Preview 5, Preview 4 |
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/f46864b438e32b78105495ac41b340acf42560b3/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

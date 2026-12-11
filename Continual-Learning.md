@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:f5d5897a4888c4777fdc1d669cec43bfbc81237f4721bdf1f671d307271799d3 -->
+<!-- reflexcore-public-wiki-v1:4c4c400c53f545b90db663007b59d264fdcbae51209553ea24fa7bb0dcf5e434 -->
 # Continual Learning
 
 Compatible observations remain scoped to their runtime and binding. Sample collection, candidate fitness, verified comparisons and activation are separate milestones.
 
-Technical source snapshot: [3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737](https://github.com/triple6xseven/ReflexCore/tree/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737).
+Technical source snapshot: [43bf8cc54213d72e087d8fbfe5078b4223d7747b](https://github.com/triple6xseven/ReflexCore/tree/43bf8cc54213d72e087d8fbfe5078b4223d7747b).
 
 ## Canonical sources
 
-- [docs/LOCAL-SKILL-LEARNING.md](https://github.com/triple6xseven/ReflexCore/blob/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737/docs/LOCAL-SKILL-LEARNING.md)
-- [docs/CS16-LEARNING.md](https://github.com/triple6xseven/ReflexCore/blob/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737/docs/CS16-LEARNING.md)
+- [docs/LOCAL-SKILL-LEARNING.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/docs/LOCAL-SKILL-LEARNING.md)
+- [docs/CS16-LEARNING.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/docs/CS16-LEARNING.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

@@ -1,15 +1,15 @@
-<!-- reflexcore-public-wiki-v1:2ee6102c2fcd0080e9c2616ff8348d78e28d63531853d7bceaffc39587ab1925 -->
+<!-- reflexcore-public-wiki-v1:e95a17b963bb110b250a9c6d1d396eb2a716b9a139b18e7dc12b2486c4e99037 -->
 # ReflexCore Wiki
 
 ReflexCore is a local-first AI agent runtime for Windows. The public alpha delivers supervised desktop automation. The Wiki links to downloads, versioned capabilities, native runtime design and verified experiments.
 
-Technical source snapshot: [3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737](https://github.com/triple6xseven/ReflexCore/tree/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737).
+Technical source snapshot: [43bf8cc54213d72e087d8fbfe5078b4223d7747b](https://github.com/triple6xseven/ReflexCore/tree/43bf8cc54213d72e087d8fbfe5078b4223d7747b).
 
 [Getting Started](https://github.com/triple6xseven/ReflexCore/wiki/Getting-Started) | [Implemented Features](https://github.com/triple6xseven/ReflexCore/wiki/Implemented-Features) | [Architecture](https://github.com/triple6xseven/ReflexCore/wiki/Architecture)
 
 ## Canonical sources
 
-- [README.md](https://github.com/triple6xseven/ReflexCore/blob/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737/README.md)
-- [docs/INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737/docs/INTEGRATION.md)
+- [README.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/README.md)
+- [docs/INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/43bf8cc54213d72e087d8fbfe5078b4223d7747b/docs/INTEGRATION.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

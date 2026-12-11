@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:d7515a11b9970c95e327a9a03728acef2bd5b0829f4038f6873417cfcccd0677 -->
+<!-- reflexcore-public-wiki-v1:ff138fed25d765ce1a0d2920da6ea01379bf9c45715bc41d28b1aa42d63512ea -->
 # Troubleshooting
 
 Check launch requirements and exact installed versions before changing configuration. Diagnose a supervised operation through its terminal outcome and the corresponding owner guide.
 
-Technical source snapshot: [ca5e29b8b62e0787be7e712023718d962a96bcc9](https://github.com/triple6xseven/ReflexCore/tree/ca5e29b8b62e0787be7e712023718d962a96bcc9).
+Technical source snapshot: [3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737](https://github.com/triple6xseven/ReflexCore/tree/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737).
 
 ## Canonical sources
 
-- [docs/WINDOWS-DOWNLOADS.md#troubleshooting-and-removal](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/WINDOWS-DOWNLOADS.md#troubleshooting-and-removal)
-- [docs/QUEUE.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/QUEUE.md)
-- [docs/REPOSITORY-SECURITY.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/REPOSITORY-SECURITY.md)
+- [docs/WINDOWS-DOWNLOADS.md#troubleshooting-and-removal](https://github.com/triple6xseven/ReflexCore/blob/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737/docs/WINDOWS-DOWNLOADS.md#troubleshooting-and-removal)
+- [docs/QUEUE.md](https://github.com/triple6xseven/ReflexCore/blob/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737/docs/QUEUE.md)
+- [docs/REPOSITORY-SECURITY.md](https://github.com/triple6xseven/ReflexCore/blob/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737/docs/REPOSITORY-SECURITY.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

@@ -1,12 +1,12 @@
-<!-- reflexcore-public-wiki-v1:129bb1879222e9936b3536ffdeef21f5bbf905b5ce0ad5dd219c7b01d73b9945 -->
+<!-- reflexcore-public-wiki-v1:28baea6fd244b597b70278917a5482317cb7daa00754b391d1201e52e03ed667 -->
 # ReflexVision
 
 Preview a selected window or show a detached stream. Optional person detections and replay scores have separate model requirements and evidence limits.
 
-Technical source snapshot: [ca5e29b8b62e0787be7e712023718d962a96bcc9](https://github.com/triple6xseven/ReflexCore/tree/ca5e29b8b62e0787be7e712023718d962a96bcc9).
+Technical source snapshot: [3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737](https://github.com/triple6xseven/ReflexCore/tree/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737).
 
 ## Canonical sources
 
-- [docs/REFLEXVISION.md](https://github.com/triple6xseven/ReflexCore/blob/ca5e29b8b62e0787be7e712023718d962a96bcc9/docs/REFLEXVISION.md)
+- [docs/REFLEXVISION.md](https://github.com/triple6xseven/ReflexCore/blob/3fc71b1ebcbacc246f515fb5ec5f05cfb4f84737/docs/REFLEXVISION.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

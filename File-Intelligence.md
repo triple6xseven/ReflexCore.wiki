@@ -1,13 +1,16 @@
-<!-- reflexcore-public-wiki-v1:554de59b497873cad006009dcea62c3838fd32b05b3ae7ef1c1474ac1a3ee011 -->
+<!-- reflexcore-public-wiki-v1:c0820dc510482c0ab5f17ec61bbd105e00b5b5d519b6b73cd7d36d478c929f6c -->
 # File Intelligence
 
-Windows Preview 5 includes local metadata search, storage review, scan progress and per-scope automatic updates. Select an owned folder to start.
+Choose a local folder to index, search by name or check a limited sample of text files for keywords. Save a Delta checkpoint before a build, then refresh and compare. A checkpoint holds metadata and cannot restore files.
 
-Technical source snapshot: [f46864b438e32b78105495ac41b340acf42560b3](https://github.com/triple6xseven/ReflexCore/tree/f46864b438e32b78105495ac41b340acf42560b3).
+Technical source snapshot: [3f2897823446ad2e3edd6467dbabea8eaaef6231](https://github.com/triple6xseven/ReflexCore/tree/3f2897823446ad2e3edd6467dbabea8eaaef6231).
 
 ## Canonical sources
 
-- [docs/FILE-INTELLIGENCE.md](https://github.com/triple6xseven/ReflexCore/blob/f46864b438e32b78105495ac41b340acf42560b3/docs/FILE-INTELLIGENCE.md)
-- [docs/FILE-INTELLIGENCE-REFERENCES.md](https://github.com/triple6xseven/ReflexCore/blob/f46864b438e32b78105495ac41b340acf42560b3/docs/FILE-INTELLIGENCE-REFERENCES.md)
+- [docs/FILE-INTELLIGENCE.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/FILE-INTELLIGENCE.md)
+- [docs/FILE-INTELLIGENCE.md#search-an-indexed-folder](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/FILE-INTELLIGENCE.md#search-an-indexed-folder)
+- [docs/FILE-INTELLIGENCE.md#what-changed](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/FILE-INTELLIGENCE.md#what-changed)
+- [docs/FILE-INTELLIGENCE.md#match-batch-outputs](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/FILE-INTELLIGENCE.md#match-batch-outputs)
+- [docs/FILE-INTELLIGENCE-REFERENCES.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/FILE-INTELLIGENCE-REFERENCES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

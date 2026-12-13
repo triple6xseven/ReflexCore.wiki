@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:81a466d863c0acb7825fe7035d25d2f30cd5d5132d2ee56db8993c1ae3c63cf5 -->
+<!-- reflexcore-public-wiki-v1:54a4ec1f0bcbfd1545b4b096e6cfaf79fd48d03754e373a884dcb9fc6721ffb5 -->
 # World State Engine
 
 World State observes and tracks the owned Windows fixture, reconciles typed evidence, and reports applicable plans. Reports carry no authority to dispatch an effect.
 
-Technical source snapshot: [3f2897823446ad2e3edd6467dbabea8eaaef6231](https://github.com/triple6xseven/ReflexCore/tree/3f2897823446ad2e3edd6467dbabea8eaaef6231).
+Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).
 
 ## Canonical sources
 
-- [docs/WORLD-STATE.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/WORLD-STATE.md)
-- [docs/WORLD-STATE-QUALIFICATION.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/WORLD-STATE-QUALIFICATION.md)
+- [docs/WORLD-STATE.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/WORLD-STATE.md)
+- [docs/WORLD-STATE-QUALIFICATION.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/WORLD-STATE-QUALIFICATION.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

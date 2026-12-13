@@ -1,17 +1,19 @@
-<!-- reflexcore-public-wiki-v1:c9ee837740e22ad9556162744f7b4d9fc23c6b00348cd8a633012dadbb8fbcc5 -->
+<!-- reflexcore-public-wiki-v1:b31db72686cefc036005cfaa9894d598b2a44c8183ae64480641767d64612559 -->
 # Getting Started
 
-[Download Setup and SHA256SUMS.txt](https://github.com/triple6xseven/ReflexCore/releases/tag/v0.7.1-alpha.2-windows.6) for Windows 11 x64. Check the SHA-256 before running the unsigned installer. Upgrading a managed Preview 5 installation? Close Studio, widgets, the tray and running jobs, then select the existing folder. In Studio, look for `windows.6` in the title bar.
+**[Download ReflexCore for Windows](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-alpha.2-windows.6/ReflexCore-Setup-win-x64.exe)** · [Add-ons](https://github.com/triple6xseven/ReflexCore/wiki/Downloads-and-Add-ons) · [SHA-256](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-alpha.2-windows.6/SHA256SUMS.txt)
 
-Technical source snapshot: [3f2897823446ad2e3edd6467dbabea8eaaef6231](https://github.com/triple6xseven/ReflexCore/tree/3f2897823446ad2e3edd6467dbabea8eaaef6231).
+Verify the checksum before running the unsigned installer. For an update, close jobs and exit Studio, widgets and the tray. Choose the existing installation folder. Open Studio and check the title bar for `windows.6`.
+
+Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).
 
 ## Canonical sources
 
-- [docs/WINDOWS-DOWNLOADS.md#download-and-open](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/WINDOWS-DOWNLOADS.md#download-and-open)
-- [docs/WINDOWS-DOWNLOADS.md#first-tasks-in-preview-6](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/WINDOWS-DOWNLOADS.md#first-tasks-in-preview-6)
-- [docs/WINDOWS-DOWNLOADS.md#windows-preview-6](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/WINDOWS-DOWNLOADS.md#windows-preview-6)
-- [docs/WINDOWS-DOWNLOADS.md#choose-the-dependencies-you-need](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/WINDOWS-DOWNLOADS.md#choose-the-dependencies-you-need)
-- [docs/CS16-QUICK-START.md#join-directly-when-favorites-does-not-list-the-match](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/CS16-QUICK-START.md#join-directly-when-favorites-does-not-list-the-match)
-- [README.md#your-first-task](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/README.md#your-first-task)
+- [docs/WINDOWS-DOWNLOADS.md#download-and-open](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/WINDOWS-DOWNLOADS.md#download-and-open)
+- [docs/WINDOWS-DOWNLOADS.md#first-tasks-in-preview-6](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/WINDOWS-DOWNLOADS.md#first-tasks-in-preview-6)
+- [docs/WINDOWS-DOWNLOADS.md#windows-preview-6](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/WINDOWS-DOWNLOADS.md#windows-preview-6)
+- [docs/WINDOWS-DOWNLOADS.md#choose-the-dependencies-you-need](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/WINDOWS-DOWNLOADS.md#choose-the-dependencies-you-need)
+- [docs/CS16-QUICK-START.md#join-directly-when-favorites-does-not-list-the-match](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/CS16-QUICK-START.md#join-directly-when-favorites-does-not-list-the-match)
+- [README.md#your-first-task](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/README.md#your-first-task)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

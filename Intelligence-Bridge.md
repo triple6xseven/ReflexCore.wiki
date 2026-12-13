@@ -1,14 +1,16 @@
-<!-- reflexcore-public-wiki-v1:cf8fc7ea5385699467ec74a617f3cc080557a209f613bd6fec54f1e0a3a25762 -->
+<!-- reflexcore-public-wiki-v1:f9304159557ec3bd78f611265cdd5b1a3ed1bf7bdd90fc12e4f54379a1a8142e -->
 # Intelligence Bridge
 
-The optional experimental Bridge exposes scoped development evidence and recovery. The loaded client, plugin and native observer must be checked independently.
+**[Download Intelligence Bridge 0.4.2 for Codex](https://github.com/triple6xseven/ReflexCore/releases/download/reflexcore-plugin-v0.4.2/Reflex-Intelligence-Bridge-0.4.2.zip)** · [SHA-256](https://github.com/triple6xseven/ReflexCore/releases/download/reflexcore-plugin-v0.4.2/SHA256SUMS.txt) · [Add-ons](https://github.com/triple6xseven/ReflexCore/wiki/Downloads-and-Add-ons)
 
-Technical source snapshot: [3f2897823446ad2e3edd6467dbabea8eaaef6231](https://github.com/triple6xseven/ReflexCore/tree/3f2897823446ad2e3edd6467dbabea8eaaef6231).
+For developers with a Windows checkout and native observer. Verify and extract the ZIP, register its local marketplace in Codex and install **ReflexCore**. Start a fresh session in your enrolled worktree. Use `tip-top status` to check the task before continuing.
+
+Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).
 
 ## Canonical sources
 
-- [docs/CODEX-INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/CODEX-INTEGRATION.md)
-- [docs/MCP.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/MCP.md)
-- [docs/DEVBRIDGE.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/DEVBRIDGE.md)
+- [docs/CODEX-INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/CODEX-INTEGRATION.md)
+- [docs/MCP.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/MCP.md)
+- [docs/DEVBRIDGE.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/DEVBRIDGE.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

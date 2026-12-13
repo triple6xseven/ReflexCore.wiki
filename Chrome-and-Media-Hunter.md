@@ -1,16 +1,24 @@
-<!-- reflexcore-public-wiki-v1:410e43065f7fbfc942d94a57cb9dafe72a09f576f1d817508096f8433a4e8e07 -->
+<!-- reflexcore-public-wiki-v1:d7234c46428b01d8a9983eac4453dcf9c31a2fe3971416c78bd46cb003eb9c58 -->
 # Chrome and Media Hunter
 
-Open **Agent → Chrome window summary → Extension setup and repair**. Copy the extension path, load it in your chosen Chrome profile and return to Studio to pair. Review one image before queueing it. Use the widget to track transfers, change priorities or inspect an interrupted save. Page watches require separate approval.
+**[Download Windows Setup with Media Hunter](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-alpha.2-windows.6/ReflexCore-Setup-win-x64.exe)** · [SHA-256](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-alpha.2-windows.6/SHA256SUMS.txt) · [Add-ons](https://github.com/triple6xseven/ReflexCore/wiki/Downloads-and-Add-ons)
 
-Technical source snapshot: [3f2897823446ad2e3edd6467dbabea8eaaef6231](https://github.com/triple6xseven/ReflexCore/tree/3f2897823446ad2e3edd6467dbabea8eaaef6231).
+**Already using Preview 6?** Skip the download. Chrome lists Media Hunter under **ReflexCore Local Page**.
+
+1. In Studio, choose **Agent → Chrome window summary → Extension setup and repair → Copy extension path**.
+2. In Chrome, enter `chrome://extensions` in the address bar. Turn on **Developer mode**, choose **Load unpacked**, paste the path and select the folder. Pin **ReflexCore Local Page**.
+3. In Studio, choose **Connect Chrome → Copy pairing code**. Within 60 seconds, open the extension on an ordinary page, paste the private code under **Check this window** and choose **Send window summary**.
+
+When Studio shows the tab count, choose **Review Chrome image**. In the extension, use **Media Hunter → Scan page**, select an image and click **Send selection to Studio**. Review the address and choose **Save image…** in Studio.
+
+Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).
 
 ## Canonical sources
 
-- [docs/CHROME-LOCAL-PAGE.md#check-a-chrome-window-from-studio](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/CHROME-LOCAL-PAGE.md#check-a-chrome-window-from-studio)
-- [docs/CHROME-LOCAL-PAGE.md#save-one-image-from-chrome](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/CHROME-LOCAL-PAGE.md#save-one-image-from-chrome)
-- [docs/CHROME-LOCAL-PAGE.md#media-hunter-queue-and-recovery](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/CHROME-LOCAL-PAGE.md#media-hunter-queue-and-recovery)
-- [docs/CHROME-LOCAL-PAGE.md#automatically-collect-images-from-one-page](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/CHROME-LOCAL-PAGE.md#automatically-collect-images-from-one-page)
-- [docs/CHROME-LOCAL-PAGE.md#find-saved-images-by-subject](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/CHROME-LOCAL-PAGE.md#find-saved-images-by-subject)
+- [docs/CHROME-LOCAL-PAGE.md#check-a-chrome-window-from-studio](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/CHROME-LOCAL-PAGE.md#check-a-chrome-window-from-studio)
+- [docs/CHROME-LOCAL-PAGE.md#save-one-image-from-chrome](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/CHROME-LOCAL-PAGE.md#save-one-image-from-chrome)
+- [docs/CHROME-LOCAL-PAGE.md#media-hunter-queue-and-recovery](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/CHROME-LOCAL-PAGE.md#media-hunter-queue-and-recovery)
+- [docs/CHROME-LOCAL-PAGE.md#automatically-collect-images-from-one-page](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/CHROME-LOCAL-PAGE.md#automatically-collect-images-from-one-page)
+- [docs/CHROME-LOCAL-PAGE.md#find-saved-images-by-subject](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/CHROME-LOCAL-PAGE.md#find-saved-images-by-subject)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

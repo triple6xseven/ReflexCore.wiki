@@ -1,9 +1,10 @@
-<!-- reflexcore-public-wiki-v1:cae97455f24354f6adc3383fb8ab03ccfc1f79a5746c1eac76a7c71bdef543c3 -->
+<!-- reflexcore-public-wiki-v1:38e31e4ec33a01bf84ca8cd0858609382eead943142b2cd8492617fc7e820fdf -->
 # ReflexCore Wiki
 
 ## Start here
 
 - [ReflexCore Wiki](https://github.com/triple6xseven/ReflexCore/wiki/Home)
+- [Downloads and Add-ons](https://github.com/triple6xseven/ReflexCore/wiki/Downloads-and-Add-ons)
 - [Getting Started](https://github.com/triple6xseven/ReflexCore/wiki/Getting-Started)
 - [Agent folder checks](https://github.com/triple6xseven/ReflexCore/wiki/Agent-Folder-Checks)
 - [Chrome and Media Hunter](https://github.com/triple6xseven/ReflexCore/wiki/Chrome-and-Media-Hunter)
@@ -44,4 +45,4 @@
 - [Local Models](https://github.com/triple6xseven/ReflexCore/wiki/Local-Models)
 
 
-Technical source snapshot: [3f2897823446ad2e3edd6467dbabea8eaaef6231](https://github.com/triple6xseven/ReflexCore/tree/3f2897823446ad2e3edd6467dbabea8eaaef6231).
+Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).

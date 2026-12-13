@@ -1,14 +1,15 @@
-<!-- reflexcore-public-wiki-v1:acca256bed1ae2ddc3e819f1c03d71cc9e93d13994146127b91b605882bba430 -->
+<!-- reflexcore-public-wiki-v1:1638c7b827ab4745980dbdb53111b2299fc63e770f2326324c9626e72f238e80 -->
 # Engineering Quality
 
-Qualified fixes link source revisions, independent test effects and unresolved limits. The audit register distinguishes read coverage, reproduction and verified repair.
+Start with current triage. The original reports describe earlier source snapshots. Only entries marked open still need work. Separate observed defects, compatibility limits and outstanding checks.
 
-Technical source snapshot: [3f2897823446ad2e3edd6467dbabea8eaaef6231](https://github.com/triple6xseven/ReflexCore/tree/3f2897823446ad2e3edd6467dbabea8eaaef6231).
+Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).
 
 ## Canonical sources
 
-- [docs/audit/TECHNICAL-AUDIT.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/audit/TECHNICAL-AUDIT.md)
-- [docs/audit/ARCHITECTURE-FOLLOWUP.md](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/audit/ARCHITECTURE-FOLLOWUP.md)
-- [docs/audit/FINDINGS.json](https://github.com/triple6xseven/ReflexCore/blob/3f2897823446ad2e3edd6467dbabea8eaaef6231/docs/audit/FINDINGS.json)
+- [docs/audit/TECHNICAL-AUDIT.md#current-triage](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/audit/TECHNICAL-AUDIT.md#current-triage)
+- [docs/audit/TECHNICAL-AUDIT.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/audit/TECHNICAL-AUDIT.md)
+- [docs/audit/ARCHITECTURE-FOLLOWUP.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/audit/ARCHITECTURE-FOLLOWUP.md)
+- [docs/audit/FINDINGS.json](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/audit/FINDINGS.json)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

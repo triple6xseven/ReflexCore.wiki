@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:dfad39febee814b48c28dd249e087bd8d2ea490332716f066726530d457490ff -->
+<!-- reflexcore-public-wiki-v1:102f6cbc260fcb257559e7fd448b36277e256b22be8654db35e7a8192d069c95 -->
 # Cognitive Router
 
 Deterministic routing and bounded Focused cases have separate qualification. Deep Reasoning and adaptive resource work follow their own roadmap checkpoints.
 
-Technical source snapshot: [2c83462caa234127648fbbaca5a2a26d1d5d2c95](https://github.com/triple6xseven/ReflexCore/tree/2c83462caa234127648fbbaca5a2a26d1d5d2c95).
+Technical source snapshot: [16042b02c306adfeeb64155f6632ce5dca240f4c](https://github.com/triple6xseven/ReflexCore/tree/16042b02c306adfeeb64155f6632ce5dca240f4c).
 
 ## Canonical sources
 
-- [docs/COGNITIVE-ROUTER.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/COGNITIVE-ROUTER.md)
-- [docs/FOCUSED-CASES.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/FOCUSED-CASES.md)
+- [docs/COGNITIVE-ROUTER.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/docs/COGNITIVE-ROUTER.md)
+- [docs/FOCUSED-CASES.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/docs/FOCUSED-CASES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

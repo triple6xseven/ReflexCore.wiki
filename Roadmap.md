@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:d4be155fa62a8b4714ca36f1d01271bd93767d3e30fc052831d5de358bf9e27b -->
+<!-- reflexcore-public-wiki-v1:3555023059a581ade87511cbc63627877220a5403c0e90edb19baf1299f652cc -->
 # Roadmap
 
 The roadmap records current priorities, qualification gates and Project Genesis, the planned program that follows a verified autonomous Windows desktop agent.
 
-Technical source snapshot: [2c83462caa234127648fbbaca5a2a26d1d5d2c95](https://github.com/triple6xseven/ReflexCore/tree/2c83462caa234127648fbbaca5a2a26d1d5d2c95).
+Technical source snapshot: [16042b02c306adfeeb64155f6632ce5dca240f4c](https://github.com/triple6xseven/ReflexCore/tree/16042b02c306adfeeb64155f6632ce5dca240f4c).
 
 ## Canonical sources
 
-- [docs/ROADMAP.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/ROADMAP.md)
-- [docs/ROADMAP.md#project-genesis](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/ROADMAP.md#project-genesis)
-- [CHANGELOG.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/CHANGELOG.md)
+- [docs/ROADMAP.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/docs/ROADMAP.md)
+- [docs/ROADMAP.md#project-genesis](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/docs/ROADMAP.md#project-genesis)
+- [CHANGELOG.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/CHANGELOG.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

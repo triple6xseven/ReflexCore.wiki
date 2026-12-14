@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:9000956e7759c44c551e05f7090d365c4f5b855011e2e168204afa48cd13964a -->
+<!-- reflexcore-public-wiki-v1:d4be43bc1238de9137d0ac3e3c25985c4ce7e84abe13ebb887e96f85890a806a -->
 # Native Runtime
 
 The Windows runtime connects Goal, Flow and UI Automation. Owned fixtures, foreground checks and independent readback qualify the supported paths.
 
-Technical source snapshot: [2c83462caa234127648fbbaca5a2a26d1d5d2c95](https://github.com/triple6xseven/ReflexCore/tree/2c83462caa234127648fbbaca5a2a26d1d5d2c95).
+Technical source snapshot: [16042b02c306adfeeb64155f6632ce5dca240f4c](https://github.com/triple6xseven/ReflexCore/tree/16042b02c306adfeeb64155f6632ce5dca240f4c).
 
 ## Canonical sources
 
-- [docs/COGNITIVE-RUNTIME.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/COGNITIVE-RUNTIME.md)
-- [docs/QUEUE.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/QUEUE.md)
-- [docs/HANDOFF-FOLDER.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/HANDOFF-FOLDER.md)
+- [docs/COGNITIVE-RUNTIME.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/docs/COGNITIVE-RUNTIME.md)
+- [docs/QUEUE.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/docs/QUEUE.md)
+- [docs/HANDOFF-FOLDER.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/docs/HANDOFF-FOLDER.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

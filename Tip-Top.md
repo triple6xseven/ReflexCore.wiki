@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:5b03119b723601d975df6ce01d7a18602019bda8b6aab0e60af860b7ddf9d7f2 -->
+<!-- reflexcore-public-wiki-v1:4c79abe0730cebb0646a0b835c647fdd981a1e3eeb925e84f30ccde1c923763b -->
 # Tip-Top
 
 Use Tip-Top in an enrolled worktree to reconcile an authorized pass and prepare a verified continuation. Exact receipts and unfinished operations remain part of the checkpoint.
 
-Technical source snapshot: [3e583b2864f7f00f1e5c8f9cda1e4263c2ea6c07](https://github.com/triple6xseven/ReflexCore/tree/3e583b2864f7f00f1e5c8f9cda1e4263c2ea6c07).
+Technical source snapshot: [8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842](https://github.com/triple6xseven/ReflexCore/tree/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842).
 
 ## Canonical sources
 
-- [docs/TIP-TOP.md](https://github.com/triple6xseven/ReflexCore/blob/3e583b2864f7f00f1e5c8f9cda1e4263c2ea6c07/docs/TIP-TOP.md)
-- [plugins/reflexcore/skills/tip-top/SKILL.md](https://github.com/triple6xseven/ReflexCore/blob/3e583b2864f7f00f1e5c8f9cda1e4263c2ea6c07/plugins/reflexcore/skills/tip-top/SKILL.md)
+- [docs/TIP-TOP.md](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/docs/TIP-TOP.md)
+- [plugins/reflexcore/skills/tip-top/SKILL.md](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/plugins/reflexcore/skills/tip-top/SKILL.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

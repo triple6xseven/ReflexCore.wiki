@@ -1,17 +1,17 @@
-<!-- reflexcore-public-wiki-v1:cfb47e2448b0eb65cf772166d1939c357b03e3e1b858a058d1b2923f1c064daa -->
+<!-- reflexcore-public-wiki-v1:7d6a7364bcba2d6e8902ccc9fde8dbde941266a5821afa963404309fb93d37b9 -->
 # Studio and Customization
 
 Studio hosts supervised requests, queue approvals, diagnostics and the read-only skill catalogue. Appearance includes themes and type controls. The desktop Companion has separate settings.
 
-Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).
+Technical source snapshot: [2c83462caa234127648fbbaca5a2a26d1d5d2c95](https://github.com/triple6xseven/ReflexCore/tree/2c83462caa234127648fbbaca5a2a26d1d5d2c95).
 
-![Reference Studio overview](https://github.com/triple6xseven/ReflexCore/raw/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/screenshots/studio-current-overview.png)
+![Reference Studio overview](https://github.com/triple6xseven/ReflexCore/raw/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/screenshots/studio-current-overview.png)
 Reference screenshot. See the gallery for capture provenance.
 
 ## Canonical sources
 
-- [docs/STUDIO.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/STUDIO.md)
-- [docs/STUDIO-TYPOGRAPHY.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/STUDIO-TYPOGRAPHY.md)
-- [docs/SCREENSHOTS.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/SCREENSHOTS.md)
+- [docs/STUDIO.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/STUDIO.md)
+- [docs/STUDIO-TYPOGRAPHY.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/STUDIO-TYPOGRAPHY.md)
+- [docs/SCREENSHOTS.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/SCREENSHOTS.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

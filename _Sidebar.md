@@ -1,4 +1,4 @@
-<!-- reflexcore-public-wiki-v1:38e31e4ec33a01bf84ca8cd0858609382eead943142b2cd8492617fc7e820fdf -->
+<!-- reflexcore-public-wiki-v1:6d73e47801b997bc1040435b081a9b32aa3b535d8478a4bcc22b92d5d1c795cc -->
 # ReflexCore Wiki
 
 ## Start here
@@ -39,10 +39,11 @@
 
 ## Optional experiences
 
+- [Project Oracle](https://github.com/triple6xseven/ReflexCore/wiki/Project-Oracle)
 - [ReflexVision](https://github.com/triple6xseven/ReflexCore/wiki/ReflexVision)
 - [Game Intelligence](https://github.com/triple6xseven/ReflexCore/wiki/Game-Intelligence)
 - [ReflexCompanion](https://github.com/triple6xseven/ReflexCore/wiki/ReflexCompanion)
 - [Local Models](https://github.com/triple6xseven/ReflexCore/wiki/Local-Models)
 
 
-Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).
+Technical source snapshot: [2c83462caa234127648fbbaca5a2a26d1d5d2c95](https://github.com/triple6xseven/ReflexCore/tree/2c83462caa234127648fbbaca5a2a26d1d5d2c95).

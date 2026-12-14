@@ -1,9 +1,9 @@
-<!-- reflexcore-public-wiki-v1:7df54e007859b91db5a96fbcede870d9c96ca5618b3681ee44eb234fc2addd03 -->
+<!-- reflexcore-public-wiki-v1:146ee4412cd570e15ffdca1d220faf3f59e0a73a21d24f11db2d3ee52ad32b32 -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://github.com/triple6xseven/ReflexCore/tree/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7).
+Technical source snapshot: [2c83462caa234127648fbbaca5a2a26d1d5d2c95](https://github.com/triple6xseven/ReflexCore/tree/2c83462caa234127648fbbaca5a2a26d1d5d2c95).
 
 | Capability | Catalogue status |
 |---|---|
@@ -43,6 +43,7 @@ Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://gi
 | `runtime.model-console` Local provider management | Preview 4, Preview 3, Main |
 | `runtime.neural-evaluation` Managed execution and evaluation readback | Main, experimental |
 | `runtime.learning` Candidate policy fitting | Main, experimental, planned |
+| `vision.oracle` Project Oracle | Main, experimental |
 | `vision.window-preview` Source-bound window capture | Preview 4, experimental, Main |
 | `vision.world-refresh` Read-only desktop refresh | Main, fixture |
 | `vision.offline-scoring` Annotated frame replay and scoring | Main, experimental |
@@ -57,11 +58,11 @@ Technical source snapshot: [ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7](https://gi
 | `game.citadel` Citadel Lab and OpenAI connection | Main, experimental |
 | `bridge.recovery` Scoped development context | Bridge 0.4.2, experimental |
 | `bridge.knowledge` Revision-bound engineering evidence | Main |
-| `bridge.usage` Explicit usage inspection | Main, experimental |
+| `bridge.usage` Managed usage | Main, experimental |
 | `distribution.windows` Setup and portable packages | Preview 6, Preview 4 |
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/ef3e80cb4f76eed2c900ea13f3146d8b1ff09db7/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/2c83462caa234127648fbbaca5a2a26d1d5d2c95/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

@@ -1,4 +1,4 @@
-<!-- reflexcore-public-wiki-v1:23f6800faff99075d70841a037993dcc7786c3ae058b122d1fe088d881568494 -->
+<!-- reflexcore-public-wiki-v1:82271052b6f1dea205f0b23303e293a2f86285ab9f6cf607df3a8e6870616a83 -->
 # ReflexCore Wiki
 
 **[Download ReflexCore for Windows](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-alpha.2-windows.6/ReflexCore-Setup-win-x64.exe)** · [Add-ons](https://github.com/triple6xseven/ReflexCore/wiki/Downloads-and-Add-ons) · [SHA-256](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-alpha.2-windows.6/SHA256SUMS.txt)
@@ -11,13 +11,13 @@ Windows 11 x64 · Preview 6 · Unsigned alpha. Verify the checksum before runnin
 
 For an offline first task, try **Agent → Try: Find largest files**.
 
-Technical source snapshot: [16042b02c306adfeeb64155f6632ce5dca240f4c](https://github.com/triple6xseven/ReflexCore/tree/16042b02c306adfeeb64155f6632ce5dca240f4c).
+Technical source snapshot: [3e583b2864f7f00f1e5c8f9cda1e4263c2ea6c07](https://github.com/triple6xseven/ReflexCore/tree/3e583b2864f7f00f1e5c8f9cda1e4263c2ea6c07).
 
 [Getting Started](https://github.com/triple6xseven/ReflexCore/wiki/Getting-Started) | [Implemented Features](https://github.com/triple6xseven/ReflexCore/wiki/Implemented-Features) | [Architecture](https://github.com/triple6xseven/ReflexCore/wiki/Architecture)
 
 ## Canonical sources
 
-- [README.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/README.md)
-- [docs/INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/16042b02c306adfeeb64155f6632ce5dca240f4c/docs/INTEGRATION.md)
+- [README.md](https://github.com/triple6xseven/ReflexCore/blob/3e583b2864f7f00f1e5c8f9cda1e4263c2ea6c07/README.md)
+- [docs/INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/3e583b2864f7f00f1e5c8f9cda1e4263c2ea6c07/docs/INTEGRATION.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

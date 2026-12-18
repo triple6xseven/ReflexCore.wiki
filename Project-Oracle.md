@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:0fd302268e7b8221abf919d1dd621fc05c3550e935b20e997015bbd3736cd195 -->
+<!-- reflexcore-public-wiki-v1:9e8fcdbec0a8cd0657a7974452ca3fa95bb88f47788d9d272eaceec0a6f2289a -->
 # Project Oracle
 
-Observe an authorized window in Studio. Choose Read text for words or Small counters for tentative bright quantities. Return to ordinary text for prompts. Open World State to compare readings. This experimental viewer is read-only and absent from Preview 6.
+In one private run, Rust scored 981 candidate entry combinations in 16.724 ms. Studio observed 26 deployment changes and a three-star result. See the [complete case study](https://github.com/triple6xseven/ReflexCore/blob/main/docs/PROJECT-ORACLE.md#from-one-scan-to-a-verified-result) for failed attempts and measurement limits. The Beta viewer is read-only. Game X control requires a separately enrolled private profile. Setup excludes private bindings and recordings.
 
-Technical source snapshot: [8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842](https://github.com/triple6xseven/ReflexCore/tree/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842).
+Technical source snapshot: [ba3d66056564eee71effb50f28ff4784e71d5462](https://github.com/triple6xseven/ReflexCore/tree/ba3d66056564eee71effb50f28ff4784e71d5462).
 
 ## Canonical sources
 
-- [docs/PROJECT-ORACLE.md](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/docs/PROJECT-ORACLE.md)
-- [docs/PROJECT-ORACLE.md#observe-a-window](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/docs/PROJECT-ORACLE.md#observe-a-window)
-- [docs/BENCHMARKS.md#oracle-selected-window-observation](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/docs/BENCHMARKS.md#oracle-selected-window-observation)
+- [docs/PROJECT-ORACLE.md](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/docs/PROJECT-ORACLE.md)
+- [docs/PROJECT-ORACLE.md#observe-a-window](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/docs/PROJECT-ORACLE.md#observe-a-window)
+- [docs/BENCHMARKS.md#oracle-selected-window-observation](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/docs/BENCHMARKS.md#oracle-selected-window-observation)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

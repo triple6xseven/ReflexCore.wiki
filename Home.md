@@ -1,9 +1,9 @@
-<!-- reflexcore-public-wiki-v1:ebb04b8704e5ce79fbb0c09a5c9bed3d75a98e790af0a8ea918752f99102b426 -->
+<!-- reflexcore-public-wiki-v1:8522047a5b6bc58478a45dad22be1a43476f36bffba64f9484a1b026abc5c3cf -->
 # ReflexCore Wiki
 
-**[Download ReflexCore for Windows](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-alpha.2-windows.6/ReflexCore-Setup-win-x64.exe)** · [Add-ons](https://github.com/triple6xseven/ReflexCore/wiki/Downloads-and-Add-ons) · [SHA-256](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-alpha.2-windows.6/SHA256SUMS.txt)
+**[Download ReflexCore for Windows](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-beta.1-windows.1/ReflexCore-Setup-win-x64.exe)** · [Add-ons](https://github.com/triple6xseven/ReflexCore/wiki/Downloads-and-Add-ons) · [SHA-256](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-beta.1-windows.1/SHA256SUMS.txt)
 
-Windows 11 x64 · Preview 6 · Unsigned alpha. Verify the checksum before running Setup.
+Windows 11 x64 · 0.7.1 Beta 1 · Unsigned prerelease. Verify the checksum before running Setup.
 
 - [Set up Media Hunter for Chrome](https://github.com/triple6xseven/ReflexCore/wiki/Chrome-and-Media-Hunter). Included with Studio.
 - [Add Intelligence Bridge to Codex](https://github.com/triple6xseven/ReflexCore/wiki/Intelligence-Bridge).
@@ -11,13 +11,13 @@ Windows 11 x64 · Preview 6 · Unsigned alpha. Verify the checksum before runnin
 
 For an offline first task, try **Agent → Try: Find largest files**.
 
-Technical source snapshot: [8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842](https://github.com/triple6xseven/ReflexCore/tree/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842).
+Technical source snapshot: [ba3d66056564eee71effb50f28ff4784e71d5462](https://github.com/triple6xseven/ReflexCore/tree/ba3d66056564eee71effb50f28ff4784e71d5462).
 
 [Getting Started](https://github.com/triple6xseven/ReflexCore/wiki/Getting-Started) | [Implemented Features](https://github.com/triple6xseven/ReflexCore/wiki/Implemented-Features) | [Architecture](https://github.com/triple6xseven/ReflexCore/wiki/Architecture)
 
 ## Canonical sources
 
-- [README.md](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/README.md)
-- [docs/INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/docs/INTEGRATION.md)
+- [README.md](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/README.md)
+- [docs/INTEGRATION.md](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/docs/INTEGRATION.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

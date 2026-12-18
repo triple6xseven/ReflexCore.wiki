@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:b7c5b8d8bad5192d456bd26467fe34b601c9274b821729b29c2e42f167d4ea8a -->
+<!-- reflexcore-public-wiki-v1:3f0d50c8254cc790e748895ffae445febc2df0dc90468635ea33bcaf91d3217d -->
 # Universal Skill System
 
 The registry declares executable contracts and verification requirements. The SDK covers declarative packages for an owned fixture. Admission and reuse require separate operator authority.
 
-Technical source snapshot: [8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842](https://github.com/triple6xseven/ReflexCore/tree/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842).
+Technical source snapshot: [ba3d66056564eee71effb50f28ff4784e71d5462](https://github.com/triple6xseven/ReflexCore/tree/ba3d66056564eee71effb50f28ff4784e71d5462).
 
 ## Canonical sources
 
-- [docs/UNIVERSAL-SKILL-RUNTIME.md](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/docs/UNIVERSAL-SKILL-RUNTIME.md)
-- [docs/SKILL-SDK.md](https://github.com/triple6xseven/ReflexCore/blob/8dcc9cc6c7cb1986c1ae562f6bd5760d53f38842/docs/SKILL-SDK.md)
+- [docs/UNIVERSAL-SKILL-RUNTIME.md](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/docs/UNIVERSAL-SKILL-RUNTIME.md)
+- [docs/SKILL-SDK.md](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/docs/SKILL-SDK.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

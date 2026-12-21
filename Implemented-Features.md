@@ -1,12 +1,13 @@
-<!-- reflexcore-public-wiki-v1:43e568e3ddd812f5dbbf65e1dc54c2367b8c86e4dc8bc170fac9a096f76fcea9 -->
+<!-- reflexcore-public-wiki-v1:7e13604196563100c8ec1fcd8ca86bf69e5b3c797b89c9b20ac7fd229ae663a3 -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [ba3d66056564eee71effb50f28ff4784e71d5462](https://github.com/triple6xseven/ReflexCore/tree/ba3d66056564eee71effb50f28ff4784e71d5462).
+Technical source snapshot: [54fe17cc6b12208419dee12f7839a275cbec2d9e](https://github.com/triple6xseven/ReflexCore/tree/54fe17cc6b12208419dee12f7839a275cbec2d9e).
 
 | Capability | Catalogue status |
 |---|---|
+| `desktop.codex-limit-note` Codex reset times | experimental |
 | `desktop.demo` Agent demo | Preview 4, Preview 3 |
 | `desktop.handoff` Verify a folder | Preview 4, Preview 3 |
 | `desktop.handoff-model` Optional checklist suggestions | Main, experimental |
@@ -17,7 +18,7 @@ Technical source snapshot: [ba3d66056564eee71effb50f28ff4784e71d5462](https://gi
 | `desktop.delta` Compare indexed changes | Beta 1, fixture |
 | `desktop.file-content` Scoped text keywords | Beta 1, fixture |
 | `desktop.file-live-index` Opt-in filesystem monitoring | Beta 1, fixture |
-| `desktop.media-watch` Watch a Chrome page | Beta 1, experimental |
+| `desktop.media-watch` Media Hunter automatic image collection | Beta 1, experimental |
 | `desktop.media-queue` Media Hunter queue | Beta 1, experimental |
 | `desktop.browser-png` Manual image collection | Beta 1, experimental |
 | `desktop.browser-window` Chrome window summary | Beta 1, experimental |
@@ -64,6 +65,6 @@ Technical source snapshot: [ba3d66056564eee71effb50f28ff4784e71d5462](https://gi
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/54fe17cc6b12208419dee12f7839a275cbec2d9e/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

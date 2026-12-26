@@ -1,4 +1,4 @@
-<!-- reflexcore-public-wiki-v1:f28dac885d184244f0c46027617bfcc9a3d59dad393274bc405075c8d9c7b7a4 -->
+<!-- reflexcore-public-wiki-v1:b02169eedf5fab125654c222171a4b11ef44c38631ec75eff62d6ce236ab4121 -->
 # Chrome and Media Hunter
 
 **[Download Windows Setup with Media Hunter](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-beta.1-windows.34/ReflexCore-Setup-win-x64.exe)** · [SHA-256](https://github.com/triple6xseven/ReflexCore/releases/download/v0.7.1-beta.1-windows.34/SHA256SUMS.txt) · [Add-ons](https://github.com/triple6xseven/ReflexCore/wiki/Downloads-and-Add-ons)
@@ -15,14 +15,14 @@ When Studio shows the tab count, choose **Review Chrome image**. In the extensio
 
 Keep the page active. In **Agent → Media Hunter queue**, use **Edit filters** to check waiting items again or **Show widget** for progress. Beta 1 supports PNG, JPEG and static WebP. One rule accepts up to 16 distinct direct links from the same origin in 30 minutes. For a single image, choose **Save image…** instead.
 
-Technical source snapshot: [94c93983e177e2b9138d23369a2ee47ef3df5753](https://github.com/triple6xseven/ReflexCore/tree/94c93983e177e2b9138d23369a2ee47ef3df5753).
+Technical source snapshot: [7895c06b6240348070922cba0621c93eb76ffb56](https://github.com/triple6xseven/ReflexCore/tree/7895c06b6240348070922cba0621c93eb76ffb56).
 
 ## Canonical sources
 
-- [docs/CHROME-LOCAL-PAGE.md#check-a-chrome-window-from-studio](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/CHROME-LOCAL-PAGE.md#check-a-chrome-window-from-studio)
-- [docs/CHROME-LOCAL-PAGE.md#start-auto-collection](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/CHROME-LOCAL-PAGE.md#start-auto-collection)
-- [docs/CHROME-LOCAL-PAGE.md#media-hunter-queue-and-recovery](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/CHROME-LOCAL-PAGE.md#media-hunter-queue-and-recovery)
-- [docs/CHROME-LOCAL-PAGE.md#save-one-image-from-chrome](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/CHROME-LOCAL-PAGE.md#save-one-image-from-chrome)
-- [docs/CHROME-LOCAL-PAGE.md#find-saved-images-by-subject](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/CHROME-LOCAL-PAGE.md#find-saved-images-by-subject)
+- [docs/CHROME-LOCAL-PAGE.md#check-a-chrome-window-from-studio](https://github.com/triple6xseven/ReflexCore/blob/7895c06b6240348070922cba0621c93eb76ffb56/docs/CHROME-LOCAL-PAGE.md#check-a-chrome-window-from-studio)
+- [docs/CHROME-LOCAL-PAGE.md#start-auto-collection](https://github.com/triple6xseven/ReflexCore/blob/7895c06b6240348070922cba0621c93eb76ffb56/docs/CHROME-LOCAL-PAGE.md#start-auto-collection)
+- [docs/CHROME-LOCAL-PAGE.md#media-hunter-queue-and-recovery](https://github.com/triple6xseven/ReflexCore/blob/7895c06b6240348070922cba0621c93eb76ffb56/docs/CHROME-LOCAL-PAGE.md#media-hunter-queue-and-recovery)
+- [docs/CHROME-LOCAL-PAGE.md#save-one-image-from-chrome](https://github.com/triple6xseven/ReflexCore/blob/7895c06b6240348070922cba0621c93eb76ffb56/docs/CHROME-LOCAL-PAGE.md#save-one-image-from-chrome)
+- [docs/CHROME-LOCAL-PAGE.md#find-saved-images-by-subject](https://github.com/triple6xseven/ReflexCore/blob/7895c06b6240348070922cba0621c93eb76ffb56/docs/CHROME-LOCAL-PAGE.md#find-saved-images-by-subject)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

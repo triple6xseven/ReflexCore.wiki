@@ -1,14 +1,14 @@
-<!-- reflexcore-public-wiki-v1:d14bdb3073cb700679fa0d3b9a310538b6b24759444d5cdffce10bb8d949a82f -->
+<!-- reflexcore-public-wiki-v1:0ead2836cb768ce5e93aff540aaa8ee42d5949651135fc7eff7519d5e498bec4 -->
 # Research and Collaboration
 
 Review the technical problem, the current Windows preview, research risks and measurable milestones for collaboration.
 
-Technical source snapshot: [94c93983e177e2b9138d23369a2ee47ef3df5753](https://github.com/triple6xseven/ReflexCore/tree/94c93983e177e2b9138d23369a2ee47ef3df5753).
+Technical source snapshot: [7895c06b6240348070922cba0621c93eb76ffb56](https://github.com/triple6xseven/ReflexCore/tree/7895c06b6240348070922cba0621c93eb76ffb56).
 
 ## Canonical sources
 
-- [docs/TECHNICAL-OVERVIEW.md](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/TECHNICAL-OVERVIEW.md)
-- [docs/EVIDENCE-OVERVIEW.md](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/EVIDENCE-OVERVIEW.md)
-- [docs/ROADMAP.md](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/ROADMAP.md)
+- [docs/TECHNICAL-OVERVIEW.md](https://github.com/triple6xseven/ReflexCore/blob/7895c06b6240348070922cba0621c93eb76ffb56/docs/TECHNICAL-OVERVIEW.md)
+- [docs/EVIDENCE-OVERVIEW.md](https://github.com/triple6xseven/ReflexCore/blob/7895c06b6240348070922cba0621c93eb76ffb56/docs/EVIDENCE-OVERVIEW.md)
+- [docs/ROADMAP.md](https://github.com/triple6xseven/ReflexCore/blob/7895c06b6240348070922cba0621c93eb76ffb56/docs/ROADMAP.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

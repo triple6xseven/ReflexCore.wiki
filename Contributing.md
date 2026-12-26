@@ -1,13 +1,13 @@
-<!-- reflexcore-public-wiki-v1:47d59fb79626980fe4fe55da3b50fbb04e5107cddbdcd2c1b30c147f93781470 -->
+<!-- reflexcore-public-wiki-v1:ba89713e20afe79b09e372fb4dfbfe22a603fd1e286ab0a3486e93c6ebbe3ee9 -->
 # Contributing
 
 Use a scoped worktree and exact-head qualification. Update the owning documentation in the same change and preserve historical evidence.
 
-Technical source snapshot: [ba3d66056564eee71effb50f28ff4784e71d5462](https://github.com/triple6xseven/ReflexCore/tree/ba3d66056564eee71effb50f28ff4784e71d5462).
+Technical source snapshot: [94c93983e177e2b9138d23369a2ee47ef3df5753](https://github.com/triple6xseven/ReflexCore/tree/94c93983e177e2b9138d23369a2ee47ef3df5753).
 
 ## Canonical sources
 
-- [AGENTS.md](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/AGENTS.md)
-- [docs/FEATURES.md#documentation-ownership](https://github.com/triple6xseven/ReflexCore/blob/ba3d66056564eee71effb50f28ff4784e71d5462/docs/FEATURES.md#documentation-ownership)
+- [AGENTS.md](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/AGENTS.md)
+- [docs/FEATURES.md#documentation-ownership](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/FEATURES.md#documentation-ownership)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)

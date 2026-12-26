@@ -1,9 +1,9 @@
-<!-- reflexcore-public-wiki-v1:7e13604196563100c8ec1fcd8ca86bf69e5b3c797b89c9b20ac7fd229ae663a3 -->
+<!-- reflexcore-public-wiki-v1:22a98a93c48068dcbc2a554275027ac3349479064d40babcb58354b083b39ef9 -->
 # Implemented Features
 
 Browse the source-backed capability catalogue. Use the owning guides to check access, dependencies and applicable tests.
 
-Technical source snapshot: [54fe17cc6b12208419dee12f7839a275cbec2d9e](https://github.com/triple6xseven/ReflexCore/tree/54fe17cc6b12208419dee12f7839a275cbec2d9e).
+Technical source snapshot: [94c93983e177e2b9138d23369a2ee47ef3df5753](https://github.com/triple6xseven/ReflexCore/tree/94c93983e177e2b9138d23369a2ee47ef3df5753).
 
 | Capability | Catalogue status |
 |---|---|
@@ -41,6 +41,7 @@ Technical source snapshot: [54fe17cc6b12208419dee12f7839a275cbec2d9e](https://gi
 | `skills.catalogue` Runtime bindings and replay statistics | Main |
 | `skills.admission` Owned fixture admission | Main, fixture |
 | `skills.sdk` Declarative package validation | Main, fixture |
+| `skills.transfer` Isolated policy transfer | experimental |
 | `runtime.model-console` Local provider management | Preview 4, Preview 3, Main |
 | `runtime.neural-evaluation` Managed execution and evaluation readback | Main, experimental |
 | `runtime.learning` Candidate policy fitting | Main, experimental, planned |
@@ -49,8 +50,8 @@ Technical source snapshot: [54fe17cc6b12208419dee12f7839a275cbec2d9e](https://gi
 | `vision.window-preview` Source-bound window capture | Preview 4, experimental, Beta 1 |
 | `vision.world-refresh` Read-only desktop refresh | Main, fixture |
 | `vision.offline-scoring` Annotated frame replay and scoring | Main, experimental |
-| `game.cs16-teammate` Owned loopback lobby and learning status | Preview 4, experimental |
-| `game.cs16-dev-test` Owned spectator and player connection | Preview 4, experimental, branch-only |
+| `game.cs16-teammate` Owned loopback lobby and learning status | Beta 1, experimental |
+| `game.cs16-dev-test` Owned spectator and player connection | Beta 1, experimental, branch-only |
 | `game.cs16-managed-match` Private Reflex matches | Main, experimental, live-qualified |
 | `game.cs16-discovery` Trusted LAN launch and direct join | Main |
 | `game.cs16-owner-server` Administrator-managed CS 1.6 bot | Main, experimental, live-qualified |
@@ -58,13 +59,13 @@ Technical source snapshot: [54fe17cc6b12208419dee12f7839a275cbec2d9e](https://gi
 | `game.cs16-self-play` Self-play evidence and learning | Main, planned |
 | `game.shared-control` Consented foreground practice controls | Main, experimental |
 | `game.citadel` Citadel Lab and OpenAI connection | Main, experimental |
-| `bridge.recovery` Scoped development context | Bridge 0.4.2, experimental |
+| `bridge.recovery` Scoped development context | Bridge 0.7.0, experimental |
 | `bridge.knowledge` Revision-bound engineering evidence | Main |
 | `bridge.usage` Managed usage | Main, experimental |
 | `distribution.windows` Setup and portable packages | Beta 1, Preview 4 |
 
 ## Canonical sources
 
-- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/54fe17cc6b12208419dee12f7839a275cbec2d9e/docs/FEATURES.md)
+- [docs/FEATURES.md](https://github.com/triple6xseven/ReflexCore/blob/94c93983e177e2b9138d23369a2ee47ef3df5753/docs/FEATURES.md)
 
 [Wiki home](https://github.com/triple6xseven/ReflexCore/wiki/Home)
